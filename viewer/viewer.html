@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CR3 Viewer</title>
+  <link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+  <div id="stage">
+    <img id="img" alt="" draggable="false" hidden>
+  </div>
+
+  <div id="spinner" role="status" aria-label="Loading photo"></div>
+
+  <div id="notice" role="alert" hidden>
+    <p id="notice-title">Couldn’t load — open in Drive first</p>
+    <p id="notice-detail"></p>
+    <button id="retry" type="button">Try again</button>
+  </div>
+
+  <div id="toolbar">
+    <span id="badge" title="Resolution currently shown"></span>
+    <button id="zoom-fit" type="button" title="Fit to window (0)">Fit</button>
+    <button id="zoom-100" type="button" title="Actual size (1)">100%</button>
+    <a id="download" title="Save the camera's embedded JPEG" hidden>Download JPEG</a>
+  </div>
+
+  <script src="viewer.js" type="module"></script>
+</body>
+</html>
